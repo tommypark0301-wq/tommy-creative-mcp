@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "my-elena-local-mcp": {
+      "command": "python",
+      "args": ["-m", "tommy_creative_mcp.server"],
+      "env": {}
+    }
+  }
+}
