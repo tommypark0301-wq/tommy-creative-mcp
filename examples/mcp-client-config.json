@@ -1,9 +1,12 @@
 {
   "mcpServers": {
-    "my-elena-local-mcp": {
-      "command": "python",
+    "tommy-creative-mcp": {
+      "command": "C:\\Users\\<your-user>\\tommy-creative-mcp\\.venv\\Scripts\\python.exe",
       "args": ["-m", "tommy_creative_mcp.server"],
-      "env": {}
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONPATH": "C:\\Users\\<your-user>\\tommy-creative-mcp\\src"
+      }
     }
   }
 }
