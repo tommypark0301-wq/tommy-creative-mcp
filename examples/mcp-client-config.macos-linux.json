@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tommy-creative-mcp": {
+      "command": "/Users/<you>/tommy-creative-mcp/.venv/bin/python",
+      "args": ["-m", "tommy_creative_mcp.server"],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONPATH": "/Users/<you>/tommy-creative-mcp/src"
+      }
+    }
+  }
+}

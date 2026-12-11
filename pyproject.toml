@@ -1,22 +1,43 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "tommy-creative-mcp"
-version = "0.1.0"
-description = "My Elena Local MCP: a safe local diagnostics and browser-helper MCP server."
+version = "0.2.0"
+description = "Tommy Local MCP: a safe, read-only local diagnostics and browser-helper MCP server."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
+authors = [{ name = "Tommy Park", email = "tommypark0301-wq@users.noreply.github.com" }]
+keywords = ["mcp", "model-context-protocol", "diagnostics", "local", "windows"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Systems Administration",
+]
 dependencies = [
-    "mcp>=1.2.0",
+    "mcp>=1.2.0,<2",
     "psutil>=5.9.8",
 ]
 
 [project.optional-dependencies]
 dev = [
+    "mcp>=1.2.0,<2",
     "pytest>=8.0.0",
+    "ruff>=0.6.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/tommypark0301-wq/tommy-creative-mcp"
+Repository = "https://github.com/tommypark0301-wq/tommy-creative-mcp"
+Issues = "https://github.com/tommypark0301-wq/tommy-creative-mcp/issues"
 
 [project.scripts]
 tommy-creative-mcp = "tommy_creative_mcp.server:main"
@@ -27,3 +48,10 @@ where = ["src"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
